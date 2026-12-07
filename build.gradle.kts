@@ -6,7 +6,7 @@ import java.time.Duration
 apply(from = "dependencies.gradle.kts")
 
 plugins {
-    id("org.jetbrains.kotlin.jvm") version "2.4.21"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
     id("xyz.jpenilla.run-paper") version "3.1.0"
     java
 }
